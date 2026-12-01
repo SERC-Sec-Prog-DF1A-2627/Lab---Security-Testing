@@ -95,7 +95,7 @@ Rerun the same two tests. Expect both to pass. Then run `python -m pytest -v`. W
 
 ## 5. Evidence · 5 minutes
 
-Complete the [remediation log](../materials/worksheets/exercise-1-remediation-log.md) and save your code. The minimum evidence is the completed validation cases, invalid-login and ownership assertions, invalid-submission database check, and the before/after ownership output with a limitation. Place your log or links in [your exercise folder](../solutions/exercise-1/README.md).
+Complete the [remediation log](../materials/worksheets/exercise-1-remediation-log.md) and save your code. The minimum evidence is the completed validation cases, invalid-login and ownership assertions, invalid-submission database check, and the before/after ownership output with a limitation.
 
 **Extensions.** Add your own Bob-owner positive test, a valid-token logout test (use `post_form(client, "/logout", {}, token_page="/tickets")`), a 61-character integration case, or verify that benign markup in a ticket is rendered as text. Record which claims remain untested.
 

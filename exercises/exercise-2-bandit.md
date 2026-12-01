@@ -51,7 +51,7 @@ Expect a clean specimen rescan, B311 still reported in the app and the owner-sco
 
 ## 4. Evaluate · 5 minutes
 
-Complete the [findings register](../materials/worksheets/exercise-2-findings-register.md). Core evidence is one triage row per rule, the observed ownership coverage gap, the revised specimen, rescan and one test result. Mark captured references as offline evidence if you used them. Save your results in [your exercise folder](../solutions/exercise-2/README.md).
+Complete the [findings register](../materials/worksheets/exercise-2-findings-register.md). Core evidence is one triage row per rule, the observed ownership coverage gap, the revised specimen, rescan and one test result. Mark captured references as offline evidence if you used them.
 
 **Extension.** Write a narrow exception decision for a confirmed non-applicable match. Define the file, rule, context, decision owner and review trigger. Explain one possible false negative and how a targeted test would improve coverage.
 

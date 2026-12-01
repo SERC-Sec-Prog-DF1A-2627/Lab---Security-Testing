@@ -83,7 +83,3 @@ Tests get independent temporary databases. Use Git diff or a fresh extraction of
 
 Use the app privately with the supplied fictional data. The repository contains exercises and teaching fixtures for a disposable workspace.
 
-## Your exercise folders
-
-- [Exercise 1](solutions/exercise-1/README.md)
-- [Exercise 2](solutions/exercise-2/README.md)
