@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}My tickets | Support Desk{% endblock %}
+{% block content %}
+<h1>My tickets</h1>
+{% if greeting %}<p>{{ greeting }}</p>{% endif %}
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}
+<form method="get" action="{{ url_for('tickets') }}">
+  <label for="q">Search ticket titles</label>
+  <input id="q" name="q" type="search" value="{{ query }}" maxlength="80">
+  <button>Search</button>
+</form>
+<ul>
+  {% for item in tickets %}
+    <li><a href="{{ url_for('ticket_detail', ticket_id=item['id']) }}">{{ item['title'] }}</a></li>
+  {% else %}
+    <li>No matching tickets.</li>
+  {% endfor %}
+</ul>
+{% endblock %}

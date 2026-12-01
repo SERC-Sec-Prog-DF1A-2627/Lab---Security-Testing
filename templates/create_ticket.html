@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}New ticket | Support Desk{% endblock %}
+{% block content %}
+<h1>New ticket</h1>
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}
+<form method="post">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label for="title">Title (1–60 characters)</label>
+  <input id="title" name="title" required maxlength="60">
+  <label for="description">Description (1–500 characters)</label>
+  <textarea id="description" name="description" required maxlength="500"></textarea>
+  <button>Create ticket</button>
+</form>
+{% endblock %}

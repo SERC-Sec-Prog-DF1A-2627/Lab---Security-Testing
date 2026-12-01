@@ -1,0 +1,88 @@
+Captured on 1 December 2026 · Bandit 1.9.4 · Block 1 starter
+
+--- starter ---
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	running on Python 3.14.10
+Run started:2026-12-01 07:37:51.224471+00:00
+
+Test results:
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: ./app.py:95:19
+94	        # Decorative copy only. This choice has no role in authorisation.
+95	        greeting = random.choice(("Select a ticket to read it.", "Use search to find a ticket."))
+96	        return render_template("tickets.html", tickets=rows, query=query, greeting=greeting)
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 223
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 1
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 1
+Files skipped (0):
+Exit status: 1
+
+--- specimens ---
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	running on Python 3.14.10
+Run started:2026-12-01 07:37:51.203002+00:00
+
+Test results:
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: ./scan_examples/candidates.py:6:13
+5	    """A text-only specimen for reviewing SQL construction."""
+6	    return f"SELECT id FROM example WHERE owner_id = {owner_id} AND title = '{title}'"
+7	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'CLASSROOM DISPLAY LABEL'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: ./scan_examples/candidates.py:10:18
+9	# Printed example copy only. The name is deliberately misleading for triage.
+10	sample_password = "CLASSROOM DISPLAY LABEL"
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 5
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 1
+		Medium: 1
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 1
+		Medium: 1
+		High: 0
+Files skipped (0):
+Exit status: 1

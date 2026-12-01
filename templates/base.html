@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Support Desk{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='desk.css') }}">
+</head>
+<body>
+  <header>
+    <a href="{{ url_for('index') }}">Secure Support Desk</a>
+    {% if session.get('user_id') %}
+      <nav aria-label="Ticket navigation">
+        <a href="{{ url_for('tickets') }}">My tickets</a>
+        <a href="{{ url_for('create_ticket') }}">New ticket</a>
+        <form action="{{ url_for('logout') }}" method="post">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <button>Sign out</button>
+        </form>
+      </nav>
+    {% endif %}
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+</body>
+</html>

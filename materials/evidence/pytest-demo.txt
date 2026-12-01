@@ -1,0 +1,54 @@
+Captured on 1 December 2026 · pytest 9.2.0 and Python 3.14.10
+
+--- Classroom label exercise: before ---
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- <workspace>/.build/venv/bin/python
+cachedir: .pytest_cache
+rootdir: <workspace>/.build/unit-demo
+plugins: platformdirs-4.14.9
+collecting ... collected 2 items
+
+test_sample_validation.py::test_blank_label_is_invalid PASSED            [ 50%]
+test_sample_validation.py::test_eight_character_label_is_valid PASSED    [100%]
+
+============================== 2 passed in 0.02s ===============================
+Command exit status: 0
+
+--- Classroom label exercise: red ---
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- <workspace>/.build/venv/bin/python
+cachedir: .pytest_cache
+rootdir: <workspace>/.build/unit-demo
+plugins: platformdirs-4.14.9
+collecting ... collected 2 items
+
+test_sample_validation.py::test_blank_label_is_invalid PASSED            [ 50%]
+test_sample_validation.py::test_eight_character_label_is_valid FAILED    [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_eight_character_label_is_valid ______________________
+
+    def test_eight_character_label_is_valid():
+>       assert valid_label("notebook") is True
+E       AssertionError: assert False is True
+E        +  where False = valid_label('notebook')
+
+test_sample_validation.py:11: AssertionError
+=========================== short test summary info ============================
+FAILED test_sample_validation.py::test_eight_character_label_is_valid - Asser...
+========================= 1 failed, 1 passed in 0.02s ==========================
+Command exit status: 1
+
+--- Classroom label exercise: green ---
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- <workspace>/.build/venv/bin/python
+cachedir: .pytest_cache
+rootdir: <workspace>/.build/unit-demo
+plugins: platformdirs-4.14.9
+collecting ... collected 2 items
+
+test_sample_validation.py::test_blank_label_is_invalid PASSED            [ 50%]
+test_sample_validation.py::test_eight_character_label_is_valid PASSED    [100%]
+
+============================== 2 passed in 0.01s ===============================
+Command exit status: 0
