@@ -1,2 +1,3 @@
-# Lab---Security-Testing
+# Lab - Security Testing
+
 Lab exercises on security testing and SAST
